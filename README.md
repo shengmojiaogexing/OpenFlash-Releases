@@ -2,6 +2,10 @@
 
 # OpenFlash Studio · 神牛固件研究工坊（安装包下载）
 
+**⭐ 请给主项目 [shengmojiaogexing/godox-firmware-lab](https://github.com/shengmojiaogexing/godox-firmware-lab) 点 Star。**
+
+这里是安装包下载仓库 `OpenFlash-Releases`，无需在此点 Star。
+
 **📸 闪光灯 / 引闪器 / 接收器 · 127 个机型及硬件版本 · G1 / G2 / G3 统一刷机台**
 
 **🖥️ Windows 安装版 / 便携版　·　📱 Android 手机端　·　免配 Python 环境**
