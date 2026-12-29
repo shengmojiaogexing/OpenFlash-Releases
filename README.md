@@ -6,17 +6,17 @@
 
 **🖥️ Windows 安装版 / 便携版　·　📱 Android 手机端　·　免配 Python 环境**
 
-[![GPL-3.0-or-later · V9.1.2-r7 · 127 个设备条目](images/project.svg)](#about)
-[![Windows x64 · Android 4.4.0 · Preview](images/download.svg)](#downloads)
+[![GPL-3.0-or-later · V9.1.2-r8 · 127 个设备条目](images/project.svg)](#about)
+[![Windows x64 · Android 4.4.1 · Preview](images/download.svg)](#downloads)
 
 [📥 安装包](#downloads)　·　[🔍 文件校验](#verify)　·　[🖼️ 界面预览](#preview)　·　[💬 QQ 群授权](#group)　·　[❓ 常见问题](#faq)
 
 </div>
 
 > [!IMPORTANT]
-> **📌 临时下架维护通知 · 2026 年 12 月 29 日**
+> **📌 双端测试版 · 2026 年 12 月 29 日**
 >
-> 当前为**本地预览版，尚未正式开放下载**。以下文件用于核对界面、版本与安装流程，不代表已通过真机刷写验收。请不要使用旧包、非官方渠道的文件或本轮预览包刷写设备。
+> **Windows 9.1.2-r8 / Android 4.4.1（20）为测试版**。本仓定期开放，已安装用户的更新中心独立提供测试更新。安卓沿用原 4.4.0 调试签名，未做正式签名或真机刷写验收。请先备份配置，不要在工作设备上试刷。
 
 ---
 
@@ -39,11 +39,11 @@
 
 | 平台 | 选择文件 | 版本 | 适合谁？ |
 | :--- | :--- | :---: | --- |
-| 🖥️ **Windows x64** | **[安装版 EXE](windows/OpenFlashStudio-Setup-9.1.2-r7-preview.20261229.exe)** | `9.1.2-r7` | 按当前用户安装，在开始菜单打开工坊。 |
-| 💻 **Windows x64** | **[便携版 EXE](windows/OpenFlashStudio-9.1.2-r7-preview.20261229.exe)** | `9.1.2-r7` | 不安装，放在单独的可写目录里运行。 |
-| 📱 **Android 8.0+ · ARM64** | **[APK · 调试版](android/OpenFlashStudio-Android-4.4.0-debug.20261229.apk)** | `4.4.0`（19） | 仅供测试，非正式发行签名。 |
+| 🖥️ **Windows x64** | **[安装版 EXE](windows/OpenFlashStudio-Setup-9.1.2-r8-test.exe)** | `9.1.2-r8` | 按当前用户安装，在开始菜单打开工坊。 |
+| 💻 **Windows x64** | **[便携版 EXE](windows/OpenFlashStudio-9.1.2-r8-test.exe)** | `9.1.2-r8` | 不安装，放在单独的可写目录里运行。 |
+| 📱 **Android 8.0+ · ARM64** | **[APK · 调试版](android/OpenFlashStudio-Android-4.4.1-debug.apk)** | `4.4.1`（20） | 仅供测试，非正式发行签名。 |
 
-> **🔎 怎么区分新旧包？** 这一轮没有改核心版本号，请同时核对文件名末尾的 `20261229` 和 SHA-256。只看 `r7` 或 `4.4.0`，可能拿到同版本的旧文件。
+> **🔎 怎么区分新旧包？** 上一版是 Windows `r7` / Android `4.4.0`（19）。本轮应为 **`r8` / `4.4.1`（20）**，请同时核对文件名和 SHA-256。
 
 [📋 版本、文件大小与构建类型](release-manifest.json)　·　[🔍 SHA-256 校验表](checksums/SHA256SUMS.txt)　·　[⚠️ 风险声明](DISCLAIMER.md)
 
@@ -55,7 +55,7 @@
 在下载目录打开 PowerShell，把示例里的文件名换成实际下载的文件名：
 
 ```powershell
-Get-FileHash -Algorithm SHA256 .\OpenFlashStudio-9.1.2-r7-preview.20261229.exe
+Get-FileHash -Algorithm SHA256 .\OpenFlashStudio-9.1.2-r8-test.exe
 ```
 
 在 [校验表](checksums/SHA256SUMS.txt) 中找到同名文件，比对 `Hash` 一栏的 **64 位摘要**，大小写不影响结果。只要有一位不同就不要运行。摘要一致仅说明文件与清单相符，不代表通过了真机验证。
@@ -63,6 +63,15 @@ Get-FileHash -Algorithm SHA256 .\OpenFlashStudio-9.1.2-r7-preview.20261229.exe
 </details>
 
 ---
+
+<a id="changes"></a>
+
+## 📜 本轮更新了什么？
+
+- **固件定制**：电脑三列、窄屏两列，右侧或底部核对已选机型。桌面版补齐完整的离线图文帮助。
+- **软件授权**：固件生成和进入 G1–G3 刷机台共用当轮群码。关闭新授权不影响已通过本轮验证的客户端；换码后需重新验证。
+- **机型与文件**：增加 V1mid S / F，区分 X3 Pro N V1.14 两种原厂修订。新版保留原厂热靴，默认关闭早期修订专属选项。
+- **升级顺序**：先升级应用，重新打开后再检查签名内容包。软件不会自动写入灯或引闪器，旧的导出文件不会变。
 
 <a id="preview"></a>
 

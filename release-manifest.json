@@ -1,38 +1,38 @@
 {
   "schema": 1,
   "product": "OpenFlash Studio",
-  "version": "9.1.2-r7",
-  "android_version": "4.4.0",
-  "channel": "preview",
+  "version": "9.1.2-r8",
+  "android_version": "4.4.1",
+  "channel": "test",
   "build_date": "2026-12-29",
   "published_at": null,
   "source_repository": "https://github.com/shengmojiaogexing/godox-firmware-lab",
   "artifacts": [
     {
-      "file": "windows/OpenFlashStudio-Setup-9.1.2-r7-preview.20261229.exe",
+      "file": "windows/OpenFlashStudio-Setup-9.1.2-r8-test.exe",
       "platform": "windows-x64",
       "type": "installer",
-      "size": 25889612,
-      "sha256": "450a341bb71767db85efb56de92bb4d862843baced30202f961c524fbba5dd4d"
+      "size": 26336953,
+      "sha256": "e50057233a893c198e637ea32cdd4667b5d4d181dcbc56a163e5ac1fc163cfa9"
     },
     {
-      "file": "windows/OpenFlashStudio-9.1.2-r7-preview.20261229.exe",
+      "file": "windows/OpenFlashStudio-9.1.2-r8-test.exe",
       "platform": "windows-x64",
       "type": "portable",
-      "size": 24215111,
-      "sha256": "ae870f8bcec434c671be249e3a743fb1e16ad00103aef3180522bcb1d5e20290"
+      "size": 24630680,
+      "sha256": "42248a985f5dae1265ffcf5fe0feef01d1abb1f3767f50296bfafd656372790f"
     },
     {
-      "file": "android/OpenFlashStudio-Android-4.4.0-debug.20261229.apk",
+      "file": "android/OpenFlashStudio-Android-4.4.1-debug.apk",
       "platform": "android-arm64-v8a",
       "type": "debug",
       "size": 32034580,
-      "sha256": "66e325b5a0538415b8c922db06fdb5778503c23ac38df819f8e401aa67ea476a",
-      "version_code": 19,
+      "sha256": "6b4490c86c5242a0bc526bac64b6ebc8538179a67ddc8ceb6fc1de8e07881936",
+      "version_code": 20,
       "min_sdk": 26,
       "signing": "debug"
     }
   ],
-  "notes": "内部预览，未开放下载。Windows 含图文离线说明。APK 为调试签名，非正式发行包。尚未完成真机刷写测试。",
-  "source_commit": "2f46652cb8fb098d9172202612964af36b6a3e28"
+  "notes": "测试版。Android 4.4.1 (20) 沿用 4.4.0 调试签名；Windows r8 内置完整中文手册。更新中心独立提供测试更新，子仓开放时间以公告为准。尚未完成真机刷写验证。",
+  "source_commit": "5f5b56c2100544b5ae49b3811a6fdc64bc169b08"
 }
