@@ -10,8 +10,8 @@
 
 **🖥️ Windows 安装版 / 便携版　·　📱 Android 手机端　·　免配 Python 环境**
 
-[![GPL-3.0-or-later · V9.1.2-r10 · 127 个设备条目](images/project.svg)](#about)
-[![Windows x64 · Android 4.4.1 · Preview](images/download.svg)](#downloads)
+[![GPL-3.0-or-later · V9.1.2-r7 · 127 个设备条目](images/project.svg)](#about)
+[![Windows x64 · Android 4.4.0 · Preview](images/download.svg)](#downloads)
 
 [📥 安装包](#downloads)　·　[🔍 文件校验](#verify)　·　[🖼️ 界面预览](#preview)　·　[💬 QQ 群授权](#group)　·　[❓ 常见问题](#faq)
 
@@ -20,11 +20,11 @@
 > [!IMPORTANT]
 > **📣 本轮开放时间：2026 年 12 月 29 日 — 2027 年 1 月 3 日 23:59（北京时间）**
 >
-> 👉 **[进入本轮下载页 · Windows EXE / Android APK](https://github.com/shengmojiaogexing/OpenFlash-Releases/releases/tag/v9.1.2-r10-test)**。展开 **Assets**，按平台选一个文件即可；`Source code` 不是安装包。下载不用群码，软件授权请看 [QQ 群公告](#group)。
+> 👉 **[进入本轮下载页 · Windows EXE / Android APK](https://github.com/shengmojiaogexing/OpenFlash-Releases/releases/tag/v9.1.2-r7)**。展开 **Assets**，按平台选一个文件即可；`Source code` 不是安装包。下载不用群码，软件授权请看 [QQ 群公告](#group)。
 >
 > 到期后安装包子仓转为私有，同时停止新增授权。**本轮已授权用户仍可联网使用，源码仓和应用更新中心照常提供服务。** 下一轮换码后需要重新验证。
 >
-> **本次为测试版**：Windows 9.1.2-r10 / Android 4.4.1（20）。安卓沿用原 4.4.0 调试签名，尚未完成真机刷写验收。请先备份配置，不要在工作设备上试刷。
+> **所有安装包只放在本仓**，源码仓 `godox-firmware-lab` 不存放任何 EXE / APK。**本次为测试版**：Windows 9.1.2-r7 / Android 4.4.0（19）。安卓为调试签名包，尚未完成真机刷写验收。请先备份配置，不要在工作设备上试刷。
 
 ---
 
@@ -47,11 +47,12 @@
 
 | 平台 | 选择文件 | 版本 | 适合谁？ |
 | :--- | :--- | :---: | --- |
-| 🖥️ **Windows x64** | **[安装版 EXE](windows/OpenFlashStudio-Setup-9.1.2-r10-test.exe)** | `9.1.2-r10` | 按当前用户安装，在开始菜单打开工坊。 |
-| 💻 **Windows x64** | **[便携版 EXE](windows/OpenFlashStudio-9.1.2-r10-test.exe)** | `9.1.2-r10` | 不安装，放在单独的可写目录里运行。 |
-| 📱 **Android 8.0+ · ARM64** | **[APK · 调试版](android/OpenFlashStudio-Android-4.4.1-debug.apk)** | `4.4.1`（20） | 仅供测试，非正式发行签名。 |
+| 🖥️ **Windows x64** | **[安装版 EXE](windows/OpenFlashStudio-Setup-9.1.2-r7-build2.exe)** | `9.1.2-r7` | 按当前用户安装，在开始菜单打开工坊。 |
+| 📱 **Android 8.0+ · ARM64** | **[APK · 调试版](android/OpenFlashStudio-Android-v4.4.0.apk)** | `4.4.0`（19） | 仅供测试，非正式发行签名。 |
 
-> **🔎 怎么区分新旧包？** Windows 本轮由 `r9` 升至 **`r10`**；Android 仍为 **`4.4.1`（20）**，已安装用户无须重装，请同时核对文件名和 SHA-256。
+> **🔎 怎么区分新旧包？** 本轮 Windows 为 **`9.1.2-r7`（`build2`）**，Android 为 **`4.4.0`（19）**；本轮只提供 Windows 安装版，便携版暂时下架。请同时核对文件名和 SHA-256。
+>
+> **🗂️ 历史版本**：r2–r6、macOS v9.1.2 等旧安装包已归档到 [历史安装包归档](https://github.com/shengmojiaogexing/OpenFlash-Releases/releases/tag/v9.1.2-archive-r2-r6)，仅供留存，不建议使用。
 
 [📋 版本、文件大小与构建类型](release-manifest.json)　·　[🔍 SHA-256 校验表](checksums/SHA256SUMS.txt)　·　[⚠️ 风险声明](DISCLAIMER.md)
 
@@ -63,7 +64,7 @@
 在下载目录打开 PowerShell，把示例里的文件名换成实际下载的文件名：
 
 ```powershell
-Get-FileHash -Algorithm SHA256 .\OpenFlashStudio-9.1.2-r10-test.exe
+Get-FileHash -Algorithm SHA256 .\OpenFlashStudio-Setup-9.1.2-r7-build2.exe
 ```
 
 在 [校验表](checksums/SHA256SUMS.txt) 中找到同名文件，比对 `Hash` 一栏的 **64 位摘要**，大小写不影响结果。只要有一位不同就不要运行。摘要一致仅说明文件与清单相符，不代表通过了真机验证。
@@ -76,13 +77,11 @@ Get-FileHash -Algorithm SHA256 .\OpenFlashStudio-9.1.2-r10-test.exe
 
 ## 📜 本轮更新了什么？
 
-- **Windows r10**：修复更新中心下载核心程序时提示「下载 Core 更新失败: The read operation timed out」。下载等待由 30 秒延长到 120 秒，短暂断网会自动重试 2 次，失败时清理半截临时文件。
-- **升级说明**：已装 r8 / r9 的用户可在更新中心检查更新，或直接下载本轮 EXE 覆盖安装。Android 4.4.1（20）和内容包不变，无须重装；本次不需要重刷设备。
-- **旧版留档**：[Windows r9 发布记录](https://github.com/shengmojiaogexing/OpenFlash-Releases/releases/tag/v9.1.2-r9-test) · [Windows r8 发布记录](https://github.com/shengmojiaogexing/OpenFlash-Releases/releases/tag/v9.1.2-r8-test)。
+- **Windows r7**：修复应用内「立即重启」与 Core 更新自动重启后启动异常（`Failed to remove temporary directory`）；核心版本不再被旧内容包降级；新增「使用说明」页自动拉取最新 README；刷机台新增 G1 驱动一键安装（`03EB:2FED`），`03EB:2FEA` 内置 Zadig 兜底。
+- **升级说明**：r6 用户请手动安装一次本 r7 安装包，之后重启与自更新即可正常工作；数据、内容包与按键预设保留。
+- **旧版留档**：[历史安装包归档（r2–r6 / macOS v9.1.2）](https://github.com/shengmojiaogexing/OpenFlash-Releases/releases/tag/v9.1.2-archive-r2-r6) · [Windows r8 发布记录](https://github.com/shengmojiaogexing/OpenFlash-Releases/releases/tag/v9.1.2-r8-test)。
 
-- **Windows r9**：关闭授权框后，迟到的检查结果不再弹窗；重查保留输入。网络较慢时请等检查结束，恢复联网后可重新核验原授权。
-- **AD100 Pro II V1.07**：第 14 项 KEY 可掉电保存。AR 目前与 ON 相同，未启用抗重放。已修正旧内容包的显示，不需要重刷设备。
-
+- **Android 4.4.0（19）**：沿用上一轮调试签名包，本轮未重新打包；已安装用户无须重装。
 - **固件定制**：电脑三列、窄屏两列，右侧或底部核对已选机型。桌面版补齐完整的离线图文帮助。
 - **软件授权**：固件生成和进入 G1–G3 刷机台共用当轮群码。关闭新授权不影响已通过本轮验证的客户端；换码后需重新验证。
 - **机型与文件**：增加 V1mid S / F，区分 X3 Pro N V1.14 两种原厂修订。新版保留原厂热靴，默认关闭早期修订专属选项。

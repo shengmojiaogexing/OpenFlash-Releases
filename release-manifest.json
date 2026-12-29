@@ -1,45 +1,38 @@
 {
   "schema": 1,
   "product": "OpenFlash Studio",
-  "version": "9.1.2-r10",
-  "android_version": "4.4.1",
+  "version": "9.1.2-r7",
+  "android_version": "4.4.0",
   "channel": "test",
-  "build_date": "2026-12-29",
-  "published_at": "2026-12-29T23:36:56+08:00",
+  "build_date": "2026-12-19",
+  "published_at": "2026-12-30T01:08:00+08:00",
   "source_repository": "https://github.com/shengmojiaogexing/godox-firmware-lab",
   "artifacts": [
     {
-      "file": "windows/OpenFlashStudio-Setup-9.1.2-r10-test.exe",
+      "file": "windows/OpenFlashStudio-Setup-9.1.2-r7-build2.exe",
       "platform": "windows-x64",
       "type": "installer",
-      "size": 26340041,
-      "sha256": "a9525e257dc624a07d7c82a25627d8bb3fde3e0ba4260a03bdf69cf8d5966df6"
+      "size": 23950341,
+      "sha256": "a213beff915ebf23a76da9d9e3eb1332c20c6f42f809a165c898f9f115f74d64"
     },
     {
-      "file": "windows/OpenFlashStudio-9.1.2-r10-test.exe",
-      "platform": "windows-x64",
-      "type": "portable",
-      "size": 24634263,
-      "sha256": "38f873ed3cc85781c9e06566f8d3dc2a41a8ba29ace7129fc25cda6ffa286586"
-    },
-    {
-      "file": "android/OpenFlashStudio-Android-4.4.1-debug.apk",
+      "file": "android/OpenFlashStudio-Android-v4.4.0.apk",
       "platform": "android-arm64-v8a",
       "type": "debug",
-      "size": 32034580,
-      "sha256": "6b4490c86c5242a0bc526bac64b6ebc8538179a67ddc8ceb6fc1de8e07881936",
-      "version_code": 20,
+      "size": 32026660,
+      "sha256": "420565b1fbfced4a85981a1a025178e5bc34fe94dc368b381569e949aba84ae3",
+      "version_code": 19,
       "min_sdk": 26,
       "signing": "debug"
     }
   ],
-  "notes": "Windows r10 测试版：修复更新中心下载核心程序超时，下载等待延长到 120 秒并自动重试 2 次。Android 4.4.1（20）沿用 r8 的调试签名包，无需重装。未做真机刷写验收。",
-  "source_commit": "69f2c512c8ba3f1ef26c57d44e9d49ebb67b4bf7",
+  "notes": "Windows 9.1.2-r7 测试版：修复应用内重启与 Core 更新重启后的启动异常，核心版本不再被旧内容包降级，新增使用说明页自动拉取 README，刷机台支持 G1 驱动一键安装。本轮只提供 Windows 安装版，便携版暂时下架。Android 4.4.0（19）为调试签名包。安装包仅在本仓存放，源码仓不含任何 EXE / APK。未做真机刷写验收。",
+  "source_commit": "322383c81e9a16863e9ffdd77b542f5f1b029c05",
   "download_window": {
     "start_date": "2026-12-29",
     "ends_at": "2027-01-03T23:59:00+08:00",
     "timezone": "Asia/Shanghai",
     "scope": "GitHub installer downloads and new runtime authorizations only"
   },
-  "android_source_commit": "5f5b56c2100544b5ae49b3811a6fdc64bc169b08"
+  "archive_release": "https://github.com/shengmojiaogexing/OpenFlash-Releases/releases/tag/v9.1.2-archive-r2-r6"
 }
