@@ -1,26 +1,26 @@
 {
   "schema": 1,
   "product": "OpenFlash Studio",
-  "version": "9.1.2-r9",
+  "version": "9.1.2-r10",
   "android_version": "4.4.1",
   "channel": "test",
   "build_date": "2026-12-29",
-  "published_at": "2026-12-29T22:55:56+08:00",
+  "published_at": "2026-12-29T23:36:56+08:00",
   "source_repository": "https://github.com/shengmojiaogexing/godox-firmware-lab",
   "artifacts": [
     {
-      "file": "windows/OpenFlashStudio-Setup-9.1.2-r9-test.exe",
+      "file": "windows/OpenFlashStudio-Setup-9.1.2-r10-test.exe",
       "platform": "windows-x64",
       "type": "installer",
-      "size": 26337528,
-      "sha256": "5667201bc44a27ac8afa212f24cb07187e8d7246213b4c74a8898b5eee2c91d0"
+      "size": 26340041,
+      "sha256": "a9525e257dc624a07d7c82a25627d8bb3fde3e0ba4260a03bdf69cf8d5966df6"
     },
     {
-      "file": "windows/OpenFlashStudio-9.1.2-r9-test.exe",
+      "file": "windows/OpenFlashStudio-9.1.2-r10-test.exe",
       "platform": "windows-x64",
       "type": "portable",
-      "size": 24631073,
-      "sha256": "ae4dc90bd99180d0e40b43ac10b0ad992150573ced8413da56ca1f81bd66e7c8"
+      "size": 24634263,
+      "sha256": "38f873ed3cc85781c9e06566f8d3dc2a41a8ba29ace7129fc25cda6ffa286586"
     },
     {
       "file": "android/OpenFlashStudio-Android-4.4.1-debug.apk",
@@ -33,8 +33,8 @@
       "signing": "debug"
     }
   ],
-  "notes": "Windows r9 测试版：修复授权弹窗重入，更正 AD100 Pro II 的旧包说明。Android 4.4.1（20）沿用 r8 的调试签名包，无需重装。未做真机刷写验收。",
-  "source_commit": "0359d32dde427781f74819e17a65df9783a219a0",
+  "notes": "Windows r10 测试版：修复更新中心下载核心程序超时，下载等待延长到 120 秒并自动重试 2 次。Android 4.4.1（20）沿用 r8 的调试签名包，无需重装。未做真机刷写验收。",
+  "source_commit": "69f2c512c8ba3f1ef26c57d44e9d49ebb67b4bf7",
   "download_window": {
     "start_date": "2026-12-29",
     "ends_at": "2027-01-03T23:59:00+08:00",
