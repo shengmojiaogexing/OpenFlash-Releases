@@ -5,7 +5,7 @@
   "android_version": "4.4.1",
   "channel": "test",
   "build_date": "2026-12-29",
-  "published_at": null,
+  "published_at": "2026-12-29T21:37:23+08:00",
   "source_repository": "https://github.com/shengmojiaogexing/godox-firmware-lab",
   "artifacts": [
     {
@@ -34,5 +34,11 @@
     }
   ],
   "notes": "测试版。Android 4.4.1 (20) 沿用 4.4.0 调试签名；Windows r8 内置完整中文手册。更新中心独立提供测试更新，子仓开放时间以公告为准。尚未完成真机刷写验证。",
-  "source_commit": "5f5b56c2100544b5ae49b3811a6fdc64bc169b08"
+  "source_commit": "5f5b56c2100544b5ae49b3811a6fdc64bc169b08",
+  "download_window": {
+    "start_date": "2026-12-29",
+    "ends_at": "2027-01-03T23:59:00+08:00",
+    "timezone": "Asia/Shanghai",
+    "scope": "GitHub installer downloads and new runtime authorizations only"
+  }
 }
