@@ -2,7 +2,7 @@
 
 # OpenFlash Studio · 神牛固件研究工坊（安装包下载）
 
-**⭐ 请给主项目 [shengmojiaogexing/godox-firmware-lab](https://github.com/shengmojiaogexing/godox-firmware-lab) 点 Star。**
+### ⭐ 请给主项目 [shengmojiaogexing/godox-firmware-lab](https://github.com/shengmojiaogexing/godox-firmware-lab) 点 Star。
 
 这里是安装包下载仓库 `OpenFlash-Releases`，无需在此点 Star。
 
