@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "product": "OpenFlash Studio",
+  "version": "9.1.2-r7",
+  "android_version": "4.4.0",
+  "channel": "preview",
+  "build_date": "2026-12-29",
+  "published_at": null,
+  "source_repository": "https://github.com/shengmojiaogexing/godox-firmware-lab",
+  "artifacts": [
+    {
+      "file": "windows/OpenFlashStudio-Setup-9.1.2-r7-preview.20261229.exe",
+      "platform": "windows-x64",
+      "type": "installer",
+      "size": 25889612,
+      "sha256": "450a341bb71767db85efb56de92bb4d862843baced30202f961c524fbba5dd4d"
+    },
+    {
+      "file": "windows/OpenFlashStudio-9.1.2-r7-preview.20261229.exe",
+      "platform": "windows-x64",
+      "type": "portable",
+      "size": 24215111,
+      "sha256": "ae870f8bcec434c671be249e3a743fb1e16ad00103aef3180522bcb1d5e20290"
+    },
+    {
+      "file": "android/OpenFlashStudio-Android-4.4.0-debug.20261229.apk",
+      "platform": "android-arm64-v8a",
+      "type": "debug",
+      "size": 32034580,
+      "sha256": "66e325b5a0538415b8c922db06fdb5778503c23ac38df819f8e401aa67ea476a",
+      "version_code": 19,
+      "min_sdk": 26,
+      "signing": "debug"
+    }
+  ],
+  "notes": "内部预览，未开放下载。Windows 含图文离线说明。APK 为调试签名，非正式发行包。尚未完成真机刷写测试。",
+  "source_commit": "2f46652cb8fb098d9172202612964af36b6a3e28"
+}

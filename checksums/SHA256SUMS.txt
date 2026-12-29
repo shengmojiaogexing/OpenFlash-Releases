@@ -1,0 +1,3 @@
+450a341bb71767db85efb56de92bb4d862843baced30202f961c524fbba5dd4d  windows/OpenFlashStudio-Setup-9.1.2-r7-preview.20261229.exe
+ae870f8bcec434c671be249e3a743fb1e16ad00103aef3180522bcb1d5e20290  windows/OpenFlashStudio-9.1.2-r7-preview.20261229.exe
+66e325b5a0538415b8c922db06fdb5778503c23ac38df819f8e401aa67ea476a  android/OpenFlashStudio-Android-4.4.0-debug.20261229.apk

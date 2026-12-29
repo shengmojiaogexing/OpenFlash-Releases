@@ -1,0 +1,23 @@
+# 发布仓默认拒绝其他文件，包括旧包归档、运行数据和签名材料。
+/*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/DISCLAIMER.md
+!/release-manifest.json
+!/checksums/
+/checksums/*
+!/checksums/SHA256SUMS.txt
+!/windows/
+/windows/*
+!/windows/OpenFlashStudio-*.exe
+!/android/
+/android/*
+!/android/OpenFlashStudio-Android-*.apk
+!/images/
+/images/*
+!/images/project.svg
+!/images/download.svg
+!/images/desktop.png
+!/images/access.png
+!/images/qq_group_crop.jpg
